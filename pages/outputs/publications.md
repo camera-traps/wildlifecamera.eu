@@ -11,6 +11,8 @@ permalink: /publications/
 
 ## 2026
 
+**Salvatori M**, Palencia P, **Iannarilli F**, **Cagnacci F**, **Hofmeester TR**, **Jansen P**, **Rovero F**, Sollmann R (2026) Camera Trapping and Sampling Design: A Synthesis of Current Evidence. _Mammal Review_ 56, no. 4: e70050. <https://doi.org/10.1111/mam.70050>
+
 Dixon Z, Brans K (supervisor), **Bollen M** (co-supervisor), **Casaer J** (co-supervisor) (2026) Response of ungulates in a Belgian nature park to two anthropogenic disturbances: hunting and recreation. _Vrije Universiteit Brussel_, 40 pp. _Master thesis_{:.badge .bg-secondary}
 
 Kerremans R, Baeten L (supervisor), **Casaer J** (co-supervisor), Vanroy T (co-supervisor) (2026) Assessing the influence of vegetation structure on detection distance in camera trap data. _Ghent University_, 89 pp. _Master thesis_{:.badge .bg-secondary}
