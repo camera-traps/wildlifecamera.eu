@@ -11,9 +11,9 @@ permalink: /publications/
 
 ## 2026
 
-Santoro S, Gutiérrez-Zapata S, Bautista C, Beery S, Calzada J, Dussert G, Fernández-Berni J, **Frauendorf M**, **Henrich M**, **Iannarilli F**, **Liefting Y**, **Miele V**, Mittelman P, Palencia P, Velasco-Montero D, Wong ST, Zedrosser A (2026) More Tools Than Users: A Scoping Review of Image-Processing Automation in Mammal Camera Trapping. _Mammal Review 56_, no. 4: e70052. <https://doi.org/10.1111/mam.70052> <!-- Oct 30 -->
+Santoro S, Gutiérrez-Zapata S, Bautista C, Beery S, Calzada J, Dussert G, Fernández-Berni J, **Frauendorf M**, **Henrich M**, **Iannarilli F**, **Liefting Y**, **Miele V**, Mittelman P, **Palencia P**, Velasco-Montero D, Wong ST, Zedrosser A (2026) More Tools Than Users: A Scoping Review of Image-Processing Automation in Mammal Camera Trapping. _Mammal Review 56_, no. 4: e70052. <https://doi.org/10.1111/mam.70052> <!-- Oct 30 -->
 
-**Salvatori M**, Palencia P, **Iannarilli F**, **Cagnacci F**, **Hofmeester TR**, **Jansen P**, **Rovero F**, Sollmann R (2026) Camera Trapping and Sampling Design: A Synthesis of Current Evidence. _Mammal Review_ 56, no. 4: e70050. <https://doi.org/10.1111/mam.70050> <!-- Oct 29 -->
+**Salvatori M**, **Palencia P**, **Iannarilli F**, **Cagnacci F**, **Hofmeester TR**, **Jansen P**, **Rovero F**, Sollmann R (2026) Camera Trapping and Sampling Design: A Synthesis of Current Evidence. _Mammal Review_ 56, no. 4: e70050. <https://doi.org/10.1111/mam.70050> <!-- Oct 29 -->
 
 Sollmann R, Kays R, Cove MV, **Hofmeester TR**, McShea WJ, Rooney B, **Iannarilli F** (2026) Combining Disparate Camera-Trap Surveys: Impacts of Spatial Bias and Design Variation on Large-Scale Ecological Inference. _Journal of Biogeography_ 53, no. 8: e70333. <https://doi.org/10.1111/jbi.70333> <!-- Aug 16 -->
 
