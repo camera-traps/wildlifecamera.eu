@@ -9,6 +9,10 @@ permalink: /outreach/
 
 ## 2026
 
+**Duniš L**, Bončina A, Babič A, **Iannarilli F**, Zhang G, **Bužan E** (2026) Integrating camera traps and environmental DNA to improve wild boar monitoring. [14th International Symposium on Wild Boar and Other Suids](https://14iwbs.agr.hr/), Zagreb, Croatia, 9-11 September 2026. _Poster_{:.badge .bg-secondary}
+
+**Papakostas K**, **Pokorny B**, **Duniš L**, **Platovšek Z**, **Bužan E** (2026). Spatiotemporal interactions between wild boar and roe deer in Slovenia. [14th International Symposium on Wild Boar and Other Suids](https://14iwbs.agr.hr/), Zagreb, Croatia, 9-11 September 2026. _Accepted talk_{:.badge .bg-secondary}
+
 Speaker T, Batist C, Hughey L, **Cagnacci F**, Davidson S, Pye J, Meneses C, **Desmet P** (2026) Wild Moves and Wild Album: New GBIF Data Portals for Animal Tracking and Camera Trap Data. [WILDLABS](https://wildlabs.net/en/article/wild-moves-and-wild-album-new-gbif-data-portals-animal-tracking-and-camera-trap-data), 4 June 2026. _News article_{:.badge .bg-secondary}
 
 **Desmet P** (2026) How a camera trap data standard enabled an ecosystem of interoperable tools. [BioMonWeek](https://biomonweek.eu/), Montpellier, France, 4-8 May 2026. [View presentation](https://speakerdeck.com/peterdesmet/how-a-camera-trap-data-standard-enabled-an-ecosystem-of-interoperable-tools). _Accepted talk_{:.badge .bg-secondary}
