@@ -249,6 +249,17 @@
   github: Cagnacci-Lab
   linkedin: federico-ossi-40928635
 
+- name: Pablo Palencia
+  role: WP7, WP10
+  image: assets/images/pablo-palencia.jpg
+  description: Biodiversity Research Institute (IMIB), University of Oviedo
+  orcid: 0000-0002-2928-4241
+  email: palencia.pablo.m@gmail.com
+  researchgate: Pablo-Palencia
+  github: PabloPalencia
+  linkedin: pablo-palencia-05a85511a
+  googlescholar: xiS_3XAAAAAJ
+
 - name: Lynn Pallemaerts
   role: WP3, WP4
   image: assets/images/lynn-pallemaerts.jpg
@@ -265,6 +276,16 @@
   orcid: 0000-0002-2755-1297
   email: st.palmero@gmail.com
   researchgate: Stefano-Palmero-2
+
+- name: Konstantinos Papakostas
+  role: WP3, WP10, WP11, WP12
+  image: /assets/images/konstantinos-papakostas.jpg
+  description: University of Primorska
+  orcid: 0009-0002-0213-9228
+  email: konstantinos.papakostas@famnit.upr.si
+  researchgate: Konstantinos-Papakostas-2
+  linkedin: konstantinos-papakostas-b10b8b244
+  googlescholar: Di1bCMAAAAAJ
 
 - name: Zarja Platovšek
   role: WP10, WP11, WP12
