@@ -23,7 +23,7 @@ Speaker T, Batist C, Hughey L, **Cagnacci F**, Davidson S, Pye J, Meneses C, **D
 
 **Ebrahimi E**, **Jansen P** (2026) camtrapReport: An R package for automating camera-trap data reporting for wildlife monitoring. Netherlands Annual Ecology Meeting ([NAEM 2026](https://www.nern.nl/courses-meetings/netherlands-annual-ecology-meeting)), Lunteren, Netherlands, 10–11 February 2026. _Poster_{:.badge .bg-secondary}
 
-**Hofmeester T** (2026) Automating the dataflow from sensor to wildlife management. Impacts on reproducibility and trust. Swedish Biodiversity Data Infrastructure Days ([SBDI Days 2026](https://biodiversitydata.se/sbdi-days-2026)), Stockholm, Sweden, 9-11 February 2026. _Invited talk_{:.badge .bg-secondary}
+**Hofmeester TR** (2026) Automating the dataflow from sensor to wildlife management. Impacts on reproducibility and trust. Swedish Biodiversity Data Infrastructure Days ([SBDI Days 2026](https://biodiversitydata.se/sbdi-days-2026)), Stockholm, Sweden, 9-11 February 2026. _Invited talk_{:.badge .bg-secondary}
 
 **Chamaillé-Jammes S**, **Deepfaune team** (2026) Faciliter les études par piège photographiques. Salon National des Professionnels de l’Écologie et de la Biodiversité ([AdNatura 2026](https://salon-adnatura.com/)), Montpellier, France, 4-7 February 2026. _Invited talk_{:.badge .bg-secondary}
 
@@ -35,13 +35,13 @@ Speaker T, Batist C, Hughey L, **Cagnacci F**, Davidson S, Pye J, Meneses C, **D
 
 **Frauendorf M** (2025) The potential of camera traps to monitor wildlife populations and the possibilities with AI (in Swedish). Sveriges Vildnad, Öster Malma, Sweden, 28 November 2025. _Invited talk_{:.badge .bg-secondary}<!-- stakeholders -->
 
-**Hofmeester T** (2025) Where, when, and how many? Camera traps show us the wildlife in the forest (in Swedish). Sveriges Vildnad, Öster Malma, Sweden, 28 November 2025. _Invited talk_{:.badge .bg-secondary}<!-- stakeholders -->
+**Hofmeester TR** (2025) Where, when, and how many? Camera traps show us the wildlife in the forest (in Swedish). Sveriges Vildnad, Öster Malma, Sweden, 28 November 2025. _Invited talk_{:.badge .bg-secondary}<!-- stakeholders -->
 
-**Frauendorf M**, Ånöstam F, **Henrich M**, Widemo F, Cromsigt J, **Heurich M**, Fiderer C,  Rönitz T, Peters A, **Hofmeester T** (2025) Using computer vision to speed up estimation of deer species reproduction from camera traps. International Wildlife Congress ([IWC 2025](https://www.iwc2025.com/)), Lillehammer, Norway, 1-4 September 2025. _Accepted talk_{:.badge .bg-secondary}
+**Frauendorf M**, Ånöstam F, **Henrich M**, Widemo F, Cromsigt J, **Heurich M**, Fiderer C,  Rönitz T, Peters A, **Hofmeester TR** (2025) Using computer vision to speed up estimation of deer species reproduction from camera traps. International Wildlife Congress ([IWC 2025](https://www.iwc2025.com/)), Lillehammer, Norway, 1-4 September 2025. _Accepted talk_{:.badge .bg-secondary}
 
 **Henrich M**, Fiderer C, **Chamaillé-Jammes S**, **Miele V**, Dussert G, **Heurich M** (2025) Evaluating AI algorithms to accelerate population density estimation of unmarked species ​based on camera trapping data. International Wildlife Congress ([IWC 2025](https://www.iwc2025.com/)), Lillehammer, Norway, 1-4 September 2025. _Accepted talk_{:.badge .bg-secondary}
 
-**Hofmeester T**, Thorsen N, Andrén H, Cromsigt J, **Frauendorf M**, Kindberg J, **Linnell J**, Odden J (2025) SCANDCAM: Developing collaborative camera-trap approached across borders. International Wildlife Congress ([IWC 2025](https://www.iwc2025.com/)), Lillehammer, Norway, 1-4 September 2025. _Accepted talk_{:.badge .bg-secondary}
+**Hofmeester TR**, **Thorsen NH**, Andrén H, Cromsigt J, **Frauendorf M**, Kindberg J, **Linnell JDC**, **Odden J** (2025) SCANDCAM: Developing collaborative camera-trap approached across borders. International Wildlife Congress ([IWC 2025](https://www.iwc2025.com/)), Lillehammer, Norway, 1-4 September 2025. _Accepted talk_{:.badge .bg-secondary}
 
 **Bužan E**, **Duniš L**, Vake L, **Velkavrh Ž**, Zirkelbach L (2025) Kaj se skriva okoli nas? (What's around us?). [Razstava Odkrivaj, sodeluj, raziskuj – Občanska znanost v Sloveniji](https://citizenscience.si/mreza/razstava-krakovski-nasip/) (Exhibition Discover, Participate, Research – Citizen Science in Slovenia), Ljubljana, Slovenia, 31 July - 1 August 2025. _Poster_{:.badge .bg-secondary}<!-- stakeholders -->
 
@@ -69,7 +69,7 @@ García-López V, **Vicente Baños J**, Carro F, Acevedo P, Ertürk A (2025) A c
 
 **Ebrahimi E**, Stubbe A, Dijkhuis LR, de Knegt HJ, **Liefting Y**, **Jansen PA** (2025) Automating camera-trap data reporting for wildlife monitoring. IX European Congress of Mammalogy ([ECM9](https://ecm9.com/)), Patras, Greece, 31 March – 4 April 2025. _Accepted talk_{:.badge .bg-secondary}
 
-**Hofmeester T**, Thorsen N, Cromsigt J, **Linnell J**, Odden J (2025) Eurasian lynx (Lynx lynx) track reindeer (Rangifer tarandus) in winter despite potential risks. IX European Congress of Mammalogy ([ECM9](https://ecm9.com/)), Patras, Greece, 31 March – 4 April 2025. _Accepted talk_{:.badge .bg-secondary}
+**Hofmeester TR**, **Thorsen NH**, Cromsigt J, **Linnell JDC**, **Odden J** (2025) Eurasian lynx (Lynx lynx) track reindeer (Rangifer tarandus) in winter despite potential risks. IX European Congress of Mammalogy ([ECM9](https://ecm9.com/)), Patras, Greece, 31 March – 4 April 2025. _Accepted talk_{:.badge .bg-secondary}
 
 **Chamaillé-Jammes S**, **Deepfaune team** (2025) Deepfaune: un logiciel pour automatiser la reconnaissance des espèces dans les images et vidéos de pièges photographiques. Premières Rencontres "Observation et Suivi de la Faune Sauvage", Perpignan, France, 21-22 February 2025. _Invited talk_{:.badge .bg-secondary}<!-- stakeholders -->
 
@@ -85,7 +85,7 @@ Dussert G, **Deepfaune team** (2024) IA et piège photo: comment reconnaître la
 
 **Rovero F**, **Iannarilli F** (2024) Camera trapping in Europe: current status and future perspectives. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Invited talk_{:.badge .bg-secondary}
 
-Odden J, Thorsen NH, **Linnell J**, **Hofmeester T** (2024) SCANDCAM: challenges and lesson learned from 12 years of lynx and wildlife monitoring in Scandinavia. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Invited talk_{:.badge .bg-secondary}
+**Odden J**, **Thorsen NH**, **Linnell JDC**, **Hofmeester TR** (2024) SCANDCAM: challenges and lesson learned from 12 years of lynx and wildlife monitoring in Scandinavia. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Invited talk_{:.badge .bg-secondary}
 
 Greco I, Salvatori M, **Rovero F** (2024) Camera-trapping protocols and the potential for large-scale and long-term monitoring programmes. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Accepted talk_{:.badge .bg-secondary}
 
@@ -93,8 +93,8 @@ Greco I, Salvatori M, **Rovero F** (2024) Camera-trapping protocols and the pote
 
 **Cagnacci F** (2024) Triggering a change: perspectives for collaborative science, conservation and policy based on camera trapping. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Invited talk_{:.badge .bg-secondary}
 
-Roilo S, **Hofmeester T**, **Frauendorf M**, Widén A, Cord A (2024) The untapped potential of camera traps for farmland biodiversity monitoring. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Accepted talk_{:.badge .bg-secondary}
+Roilo S, **Hofmeester TR**, **Frauendorf M**, Widén A, Cord A (2024) The untapped potential of camera traps for farmland biodiversity monitoring. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Accepted talk_{:.badge .bg-secondary}
 
-Thorsen NH, Tvete KO, Bischof R, Odden J, **Linnell J**, Mattisson J, Johanson Ö, Weingarth-Dachs K, Zimmermann F (2024) Visual identification of Eurasian lynx (Lynx lynx) individuals from camera trap images. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Accepted talk_{:.badge .bg-secondary}
+**Thorsen NH**, Tvete KO, Bischof R, **Odden J**, **Linnell JDC**, Mattisson J, Johanson Ö, Weingarth-Dachs K, Zimmermann F (2024) Visual identification of Eurasian lynx (Lynx lynx) individuals from camera trap images. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Accepted talk_{:.badge .bg-secondary}
 
 Nowak K, Kuberski Ł, **Bubnicki J**, Selva N (2024) Cumulative effects of Poland’s state border infrastructure and associated human activities in Białowieża Forest. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Accepted talk_{:.badge .bg-secondary}
