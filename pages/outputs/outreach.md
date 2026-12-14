@@ -9,6 +9,8 @@ permalink: /outreach/
 
 ## 2026
 
+**Henrich M** (2026) Using AI algorithms for wildlife monitoring with camera traps and its application for protected area management. [Conference on Protected Area Management in Times of Global Change](https://www.nationalpark-bayerischer-wald.bayern.de/forschung/conference/index.htm ), Neuschönau, Germany, 12-14 November 2026. _Accepted talk_{:.badge .bg-secondary}
+
 **Duniš L**, Bončina A, Babič A, **Iannarilli F**, Zhang G, **Bužan E** (2026) Integrating camera traps and environmental DNA to improve wild boar monitoring. [14th International Symposium on Wild Boar and Other Suids](https://14iwbs.agr.hr/), Zagreb, Croatia, 9-11 September 2026. _Poster_{:.badge .bg-secondary}
 
 **Papakostas K**, **Pokorny B**, **Duniš L**, **Platovšek Z**, **Bužan E** (2026). Spatiotemporal interactions between wild boar and roe deer in Slovenia. [14th International Symposium on Wild Boar and Other Suids](https://14iwbs.agr.hr/), Zagreb, Croatia, 9-11 September 2026. _Accepted talk_{:.badge .bg-secondary}
