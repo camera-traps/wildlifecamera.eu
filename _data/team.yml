@@ -10,8 +10,11 @@
   linkedin: linnell-john-d-c-b435b336
   github: johndclinnell
 
-# - name: Sunniva Bahlk
-#   description: Norwegian Institute for Nature Research (NINA)
+- name: Sunniva Bahlk
+  role: 
+  image: /assets/images/sunniva-bahlk.jpg
+  description: Norwegian Institute for Nature Research (NINA)
+  email: sunniva.bahlk@nina.no
 
 - name: Alexander Bleasdale
   role: WP11
@@ -179,7 +182,7 @@
   linkedin: tim-hofmeester
 
 - name: Fabiola Iannarilli
-  role: WP8 # Coordinator for WP7, WP8, WP9?
+  role: WP7, WP8 & WP9 (coordinator)
   image: https://avatars.githubusercontent.com/u/22197407?v=4
   description: Max Planck Institute of Animal Behavior
   orcid: 0000-0002-7018-3557
@@ -238,6 +241,13 @@
   description: Alpine Ecology Laboratory (LECA, CNRS)
   orcid: 0000-0001-7584-0088
   email: vincent.miele@cnrs.fr
+
+- name: John Odden
+  role: 
+  image: /assets/images/john-odden.jpg
+  description: Norwegian Institute for Nature Research (NINA)
+  orcid: 0000-0002-6275-8648
+  email: john.odden@nina.no
 
 - name: Federico Ossi
   role:
@@ -333,6 +343,13 @@
   orcid: 0000-0003-4816-0268
   email: lorenzo.seidenari@unifi.it
   researchgate: Lorenzo-Seidenari
+
+- name: Neri Horntvedt Thorsen
+  role: 
+  image: /assets/images/neri-thorsen.jpg
+  description: Norwegian Institute for Nature Research (NINA)
+  orcid: 0000-0002-3472-0546
+  email: neri.thorsen@nina.no
 
 - name: Žiga Velkavrh
   role: WP3
