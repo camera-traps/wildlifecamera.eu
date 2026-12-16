@@ -15,6 +15,16 @@ permalink: /outreach/
 
 **Papakostas K**, **Pokorny B**, **Duniš L**, **Platovšek Z**, **Bužan E** (2026). Spatiotemporal interactions between wild boar and roe deer in Slovenia. [14th International Symposium on Wild Boar and Other Suids](https://14iwbs.agr.hr/), Zagreb, Croatia, 9-11 September 2026. _Accepted talk_{:.badge .bg-secondary}
 
+**Linnell JDC**, Selva N (2026) Introduction to the Symposium: "Upscaling camera-trapping - integrating professional and citizen efforts for continental-scale monitoring of EBVs". 8th European Congress of Conservation Biology ([ECCB 2026](https://eccb26leiden.eu/)), Leiden, Netherlands, 6-10 July 2026. _Invited talk_{:.badge .bg-secondary}
+
+**Bleasdale A** (2026) Beyond Wildlife: Novel Applications of Camera Trap Imagery for Phenology Studies. 8th European Congress of Conservation Biology ([ECCB 2026](https://eccb26leiden.eu/)), Leiden, Netherlands, 6-10 July 2026. _Invited talk_{:.badge .bg-secondary}
+
+**Frauendorf M**, Widemo F, Ånöstam F, **Hofmeester TR** (2026) Integrating structured and unstructured camera trap data to estimate wild boar density. 8th European Congress of Conservation Biology ([ECCB 2026](https://eccb26leiden.eu/)), Leiden, Netherlands, 6-10 July 2026. _Invited talk_{:.badge .bg-secondary}
+
+**Palencia P** (2026) From photos to EBVs: Estimating wildlife density using Random Encounter Models. 8th European Congress of Conservation Biology ([ECCB 2026](https://eccb26leiden.eu/)), Leiden, Netherlands, 6-10 July 2026. _Invited talk_{:.badge .bg-secondary}
+
+Stachowicz I, **Bubnicki J** (2026) TRAPPER 2.0 open-source scalable data infrastructure for camera trap data. 8th European Congress of Conservation Biology ([ECCB 2026](https://eccb26leiden.eu/)), Leiden, Netherlands, 6-10 July 2026. _Invited talk_{:.badge .bg-secondary}
+
 Speaker T, Batist C, Hughey L, **Cagnacci F**, Davidson S, Pye J, Meneses C, **Desmet P** (2026) Wild Moves and Wild Album: New GBIF Data Portals for Animal Tracking and Camera Trap Data. [WILDLABS](https://wildlabs.net/en/article/wild-moves-and-wild-album-new-gbif-data-portals-animal-tracking-and-camera-trap-data), 4 June 2026. _News article_{:.badge .bg-secondary}
 
 **Desmet P** (2026) How a camera trap data standard enabled an ecosystem of interoperable tools. [BioMonWeek](https://biomonweek.eu/), Montpellier, France, 4-8 May 2026. [View presentation](https://speakerdeck.com/peterdesmet/how-a-camera-trap-data-standard-enabled-an-ecosystem-of-interoperable-tools). _Accepted talk_{:.badge .bg-secondary}
@@ -87,7 +97,7 @@ Dussert G, **Deepfaune team** (2024) IA et piège photo: comment reconnaître la
 
 **Odden J**, **Thorsen NH**, **Linnell JDC**, **Hofmeester TR** (2024) SCANDCAM: challenges and lesson learned from 12 years of lynx and wildlife monitoring in Scandinavia. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Invited talk_{:.badge .bg-secondary}
 
-Greco I, Salvatori M, **Rovero F** (2024) Camera-trapping protocols and the potential for large-scale and long-term monitoring programmes. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Accepted talk_{:.badge .bg-secondary}
+Greco I, Salvatori M, **Rovero F** (2024) Camera-trapping protocols and the potential for large-scale and long-term monitoring programmes. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Invited talk_{:.badge .bg-secondary}
 
 **Bubnicki J**, **Desmet P** (2024) Camtrap DP: enabling local-to-global scale data interoperability among camera trapping data producers and users. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Invited talk_{:.badge .bg-secondary}
 
@@ -95,6 +105,6 @@ Greco I, Salvatori M, **Rovero F** (2024) Camera-trapping protocols and the pote
 
 Roilo S, **Hofmeester TR**, **Frauendorf M**, Widén A, Cord A (2024) The untapped potential of camera traps for farmland biodiversity monitoring. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Accepted talk_{:.badge .bg-secondary}
 
-**Thorsen NH**, Tvete KO, Bischof R, **Odden J**, **Linnell JDC**, Mattisson J, Johanson Ö, Weingarth-Dachs K, Zimmermann F (2024) Visual identification of Eurasian lynx (Lynx lynx) individuals from camera trap images. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Accepted talk_{:.badge .bg-secondary}
+**Thorsen NH**, Tvete KO, Bischof R, **Odden J**, **Linnell JDC**, Mattisson J, Johanson Ö, Weingarth-Dachs K, Zimmermann F (2024) Visual identification of Eurasian lynx (_Lynx lynx_) individuals from camera trap images. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Accepted talk_{:.badge .bg-secondary}
 
 Nowak K, Kuberski Ł, **Bubnicki J**, Selva N (2024) Cumulative effects of Poland’s state border infrastructure and associated human activities in Białowieża Forest. 7th European Congress of Conservation Biology ([ECCB 2024](https://eccb2024.eu)), Bologna, Italy, 17-21 June 2024. _Accepted talk_{:.badge .bg-secondary}
