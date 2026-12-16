@@ -11,7 +11,7 @@ permalink: /outreach/
 
 **Linnell J**, **Iannarilli F**, Selva N (2026) From beautiful pictures of elusive wildlife to big data. Challenges and opportunities in up-scaling camera trapping. [BES Annual Meeting 2026](https://www.britishecologicalsociety.org/content/bes-annual-meeting-2026/), Birmingham, United Kingdom, 15-17 December 2026. _Invited talk_{:.badge .bg-secondary}
 
-**Desmet P** (2026) Discover, explore, analyze and publish camera trap data with ease. [BES Annual Meeting 2026](https://www.britishecologicalsociety.org/content/bes-annual-meeting-2026/), Birmingham, United Kingdom, 15-17 December 2026. _Invited talk_{:.badge .bg-secondary}
+**Desmet P** (2026) Discover, explore, analyze and publish camera trap data with ease. [BES Annual Meeting 2026](https://www.britishecologicalsociety.org/content/bes-annual-meeting-2026/), Birmingham, United Kingdom, 15-17 December 2026. [View presentation](https://speakerdeck.com/peterdesmet/use-camera-trap-data-with-ease). _Invited talk_{:.badge .bg-secondary}
 
 **Henrich M** (2026) Using AI algorithms for wildlife monitoring with camera traps and its application for protected area management. [Conference on Protected Area Management in Times of Global Change](https://www.nationalpark-bayerischer-wald.bayern.de/forschung/conference/index.htm ), Neuschönau, Germany, 12-14 November 2026. _Accepted talk_{:.badge .bg-secondary}
 
