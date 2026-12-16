@@ -15,7 +15,7 @@ Santoro S, Gutiérrez-Zapata S, Bautista C, Beery S, Calzada J, Dussert G, Fern�
 
 **Salvatori M**, **Palencia P**, **Iannarilli F**, **Cagnacci F**, **Hofmeester TR**, **Jansen P**, **Rovero F**, Sollmann R (2026) Camera Trapping and Sampling Design: A Synthesis of Current Evidence. _Mammal Review_ 56, no. 4: e70050. <https://doi.org/10.1111/mam.70050> <!-- Dec 2026 -->
 
-**Iannarilli F**, Keeves-von Wolff B, **Wikelski M**, **Heurich M**, Kays R, McShea WJ, Cove MV, et al. (2026) Snapshot Europe 2021–2022: The First Public Dataset from a Europe-Wide Camera-Trap Survey of Terrestrial Vertebrates. _Ecology_ 107(11): e70516. <https://doi.org/10.1002/ecy.70516><!-- Nov 2026 -->
+**Iannarilli F**, Keeves-von Wolff B, Wikelski M, **Heurich M**, Kays R, McShea WJ, Cove MV, et al. (2026) Snapshot Europe 2021–2022: The First Public Dataset from a Europe-Wide Camera-Trap Survey of Terrestrial Vertebrates. _Ecology_ 107(11): e70516. <https://doi.org/10.1002/ecy.70516><!-- Nov 2026 -->
 
 **Frauendorf M**, **Bubnicki JW**, Ånöstam F, Tynecki P, Wałejko Ł, Cromsigt JP, Widemo F, **Hofmeester TR** (2026) Trapper Citizen Science: An Open-Source Camera Trap Platform for Citizen Science in Wildlife Research and Management. _Ecological Applications_ 36(7): e70349. <https://doi.org/10.1002/eap.70349><!-- Oct 2026 -->
 
