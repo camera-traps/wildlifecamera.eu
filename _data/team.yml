@@ -125,7 +125,7 @@
   linkedin: magali-frauendorf-80a696a8
 
 - name: Olivier Gimenez
-  role: WP7, WP8, WP9 # Coordinator for all?
+  role: WP7, WP8 & WP9 (coordinator)
   image: /assets/images/olivier-gimenez.jpg
   description: Centre for Functional Ecology and Evolution (CEFE, CNRS)
   orcid: 0000-0001-7001-5142
@@ -135,15 +135,15 @@
   linkedin: olivier-gimenez-545451115
   github: oliviergimenez
 
--  name: Sanne Govaert
-   role: WP5
-   image: https://avatars.githubusercontent.com/u/44606923?v=4
-   description: Research Institute for Nature and Forest (INBO)
-   orcid: 0000-0002-8939-1305
-   email: sanne.govaert@inbo.be
-   researchgate: Sanne-Govaert
-   bluesky: sannegovaert.bsky.social
-   github: sannegovaert
+- name: Sanne Govaert
+  role: WP5
+  image: https://avatars.githubusercontent.com/u/44606923?v=4
+  description: Research Institute for Nature and Forest (INBO)
+  orcid: 0000-0002-8939-1305
+  email: sanne.govaert@inbo.be
+  researchgate: Sanne-Govaert
+  bluesky: sannegovaert.bsky.social
+  github: sannegovaert
 
 - name: Yon Halotel
   role: WP3, WP7, WP10
@@ -161,7 +161,7 @@
   researchgate: Maik-Henrich
 
 - name: Marco Heurich
-  role: # WP10 coordinator?
+  role: WP10 (coordinator)
   image: /assets/images/marco-heurich.jpg
   description: Bavarian Forest National Park
   orcid: 0000-0003-0051-2930
