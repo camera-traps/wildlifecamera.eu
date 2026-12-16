@@ -11,7 +11,7 @@
   github: johndclinnell
 
 - name: Sunniva Bahlk
-  role: 
+  role: WP5
   image: /assets/images/sunniva-bahlk.jpg
   description: Norwegian Institute for Nature Research (NINA)
   email: sunniva.bahlk@nina.no
@@ -109,9 +109,11 @@
   linkedin: elham-ebrahimi-90b519b8
   github: spatialecology
 
-# - name: Floor Fleurke
-#   role: WP1 (coordinator)
-#   description: Tilburg University
+- name: Floor Fleurke
+  role: WP1 (coordinator)
+  image: /assets/images/floor-fleurke.jpg
+  description: Tilburg University
+  email: f.m.fleurke@tilburguniversity.edu
 
 - name: Magali Frauendorf
   role: WP6, WP8, WP11
@@ -153,7 +155,7 @@
   email: yon.halotel@gmail.com
 
 - name: Maik Henrich
-  role: WP6, WP7, WP9, WP10, WP11
+  role: WP6, WP7, WP9, WP10 (coordinator), WP11
   image: /assets/images/maik-henrich.jpg
   description: Bavarian Forest National Park
   orcid: 0000-0001-5942-1668
@@ -191,7 +193,7 @@
   github: fabiolaIannarilli
 
 - name: Torfinn Jahren
-  role: WP3, WP13 # Coordinator for both?
+  role: WP10
   image: /assets/images/torfinn-jahren.png
   description: University of Inland Norway (INN)
   orcid: 0000-0003-0337-1790
@@ -199,7 +201,7 @@
   researchgate: Torfinn-Jahren
 
 - name: Patrick A. Jansen
-  role: # WP12 (coordinator)?
+  role: WP12
   image: /assets/images/patrick-jansen.jpg
   description: Utrecht University (UU)
   orcid: 0000-0002-4660-0314
@@ -208,11 +210,15 @@
   bluesky: patrickjansen.bsky.social
   linkedin: pajansen
 
-# - name: Klemen Jerina
-#   description: University of Ljubljana
+- name: Klemen Jerina
+  role: WP10
+  image: /assets/images/klemen-jerina.jpg
+  description: University of Ljubljana
+  orcid:
+  email: klemen.jerina@bf.uni-lj.si
 
 - name: Petra Kaczensky
-  role:
+  role: WP10
   image: /assets/images/petra-kaczensky.jpg
   description: University of Inland Norway (INN)
   orcid: 0000-0001-5428-1176
@@ -229,7 +235,7 @@
   researchgate: Yorick-Liefting
 
 - name: Anne Loison
-  role:
+  role: WP10
   image: /assets/images/anne-loison.jpg
   description: Alpine Ecology Laboratory (LECA, CNRS)
   orcid: 0000-0002-4252-0392
@@ -243,14 +249,14 @@
   email: vincent.miele@cnrs.fr
 
 - name: John Odden
-  role: 
+  role: WP10
   image: /assets/images/john-odden.jpg
   description: Norwegian Institute for Nature Research (NINA)
   orcid: 0000-0002-6275-8648
   email: john.odden@nina.no
 
 - name: Federico Ossi
-  role:
+  role: WP10
   image: /assets/images/federico-ossi.png
   description: Edmund Mach Foundation
   orcid: 0000-0001-9004-9649
@@ -280,7 +286,7 @@
   github: LynnPallemaerts
 
 - name: Stefano Palmero
-  role:
+  role: WP7
   image: /assets/images/stefano-palmero.jpg
   description: Bavarian Forest National Park
   orcid: 0000-0002-2755-1297
@@ -321,7 +327,7 @@
   github: LienReyserhove
 
 - name: Francesco Rovero
-  role:
+  role: WP7, WP10
   image: /assets/images/francesco-rovero.jpg
   description: University of Florence
   orcid: 0000-0001-6688-1494
@@ -329,7 +335,7 @@
   researchgate: Francesco-Rovero-2
 
 - name: Marco Salvatori
-  role: 
+  role: WP7
   image: /assets/images/marco-salvatori.jpg
   description: University of Florence & [MUSE](https://www.muse.it/)
   orcid: 0000-0001-5491-4797
@@ -345,7 +351,7 @@
   researchgate: Lorenzo-Seidenari
 
 - name: Neri Horntvedt Thorsen
-  role: 
+  role: WP7, WP10
   image: /assets/images/neri-thorsen.jpg
   description: Norwegian Institute for Nature Research (NINA)
   orcid: 0000-0002-3472-0546
@@ -360,17 +366,9 @@
   researchgate: Ziga-Velkavrh
 
 - name: Joaquin Vicente
-  role: # WP10 coordinator?
+  role: WP7, WP10
   image: /assets/images/joaquin-vicente.jpg
   description: University of Castilla-La Mancha 
   orcid: 0000-0001-8416-3672
   email: joaquin.vicente@uclm.es
   researchgate: Joaquin-Vicente
-
-- name: Martin Wikelski
-  role:
-  image: /assets/images/martin-wikelski.jpg
-  description: Max Planck Institute of Animal Behavior
-  orcid: 0000-0002-9790-7025
-  email: wikelski@ab.mpg.de
-  bluesky: animaltracking.bsky.social
