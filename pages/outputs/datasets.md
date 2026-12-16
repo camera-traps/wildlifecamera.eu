@@ -9,6 +9,16 @@ toc: true
 permalink: /datasets/
 ---
 
+## 2026
+
+<details markdown="1">
+<summary>WUR Campus</summary>
+
+van der Schaaf A, De Zeeuw S, **Liefting Y** (2026) Wageningen Biodiversity Initiative: WUR Campus. Agouti.eu. Occurrence dataset <https://doi.org/10.15468/krdpe6>
+
+[Download Camtrap DP](https://multimedia.agouti.eu/v1/gbif-publications/6102e884-656b-446b-97e6-bdd984a23e79/archive){:.btn .btn-sm .btn-primary}
+</details>
+
 ## 2025
 
 <details markdown="1">
